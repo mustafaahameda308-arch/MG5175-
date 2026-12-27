@@ -1,2 +1,3 @@
 # MG5175-
-Hujiiqallaalii tahekana afaan keenyaan qabadhe dhufeenjira
+Hujiijqabnejirra hujii olin dura leenjii fodhachuudhaan jalqabama afaan keenyaan qabadhe dhufeenjira
+kanatti aansuudhaan appichi kun kanamuu hinbeynedha
